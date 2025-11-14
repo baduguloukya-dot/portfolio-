@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Resume Portfolio</title>
+  <style>
+   
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+      transition: all 0.3s ease;
+    }
+
+  
+    header {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      position: relative;
+    }
+
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #00bcd4;
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+    }
+
+    header p {
+      color: #bbb;
+    }
+
+    
+    .toggle-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #00bcd4;
+      border: none;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .toggle-btn:hover {
+      background: #0097a7;
+    }
+
+   
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      margin-bottom: 1.5rem;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      transition: 0.3s ease;
+    }
+
+    h2 {
+      color: #00bcd4;
+      margin-bottom: 0.8rem;
+      border-bottom: 2px solid #00bcd4;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    ul {
+      list-style: square;
+      padding-left: 20px;
+    }
+
+    .job {
+      margin-bottom: 1rem;
+    }
+
+    .job h3 {
+      color: #333;
+    }
+
+    .job span {
+      color: gray;
+      font-size: 0.9rem;
+    }
+
+    .contact a {
+      color: #00bcd4;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #222;
+      color: white;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+
+   
+    body.dark {
+      background: #121212;
+      color: #eee;
+    }
+
+    body.dark header {
+      background: #1f1f1f;
+    }
+
+    body.dark section {
+      background: #1e1e1e;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+    }
+
+    body.dark footer {
+      background: #1f1f1f;
+    }
+
+    body.dark h2 {
+      color: #00e5ff;
+      border-color: #00e5ff;
+    }
+
+    body.dark .toggle-btn {
+      background: #333;
+      color: #00e5ff;
+      border: 1px solid #00e5ff;
+    }
+
+    body.dark .contact a {
+      color: #00e5ff;
+    }
+
+    
+    @media (max-width: 768px) {
+      header img {
+        width: 100px;
+        height: 100px;
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      section {
+        padding: 1rem;
+      }
+
+      .toggle-btn {
+        top: 10px;
+        right: 10px;
+        padding: 6px 10px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header {
+        padding: 1.5rem 1rem;
+      }
+
+      h2 {
+        font-size: 1.2rem;
+      }
+
+      p, li {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <button class="toggle-btn" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    <div class="profile">
+      <img src="https://via.placeholder.com/150" alt="Profile Picture" />
+      <h1>BADUGU LOUKYA</h1>
+     
+    </div>
+  </header>
+
+  <main>
+    <section class="about">
+      <h2>About Me</h2>
+      <p>I'm a creative developer who builds engaging websites and user interface .i love clean design ,responsive layout</p>
+        
+      
+    </section>
+
+    <section class="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>PYTHON</li>
+        <li>MS office</li>
+        <li>Git & GitHub</li>
+      </ul>
+    </section>
+        <p>
+          Developed interactive web interfaces and optimized front-end performance using React and modern CSS frameworks.
+        </p>
+      </div>
+
+      <div class="job">
+        <h3>Web Designer - XYZ Studio</h3>
+        <span>2020 - 2022</span>
+        <p>
+          Designed user-friendly websites for various clients, improving engagement and accessibility.
+        </p>
+      </div>
+    </section>
+<section id="projects">
+<div class="Projects"
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>science project</h3>
+        <p>I did a physics project in the degree third year.</p>
+      </div>
+      <div class="project-card">
+        <h3> Quiz Application – Ask multiple-choice questions and show scores</h3>
+        <p>Python project i create a Quiz application.</p>
+      </div>
+      <div class="project-card">
+        <h3>Automation Scripts</h3>
+        <p>Set of Python scripts for automating repetitive tasks like file organization and data processing.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+    <section class="education">
+      <h2>Education</h2>
+      <p><strong>Bachelor of Computer applications</strong> — anu University (2022 - 2025)</p>
+<p><strong>bipc-NRI college</strong>- (2020-2022)</p>
+<p><strong>10th-vijayavani high school</strong>-(2020)</p>
+    </section>
+
+    <section class="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:you@example.com">baduguloukya12@gmail.com</a></p>
+      <p>phone:955015546</p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/yourprofile</a></p>
+      <p>GitHub: <a href="#">github.com/loukya</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 loukya. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function toggleDarkMode() {
+      const body = document.body;
+      const btn = document.querySelector('.toggle-btn');
+      body.classList.toggle('dark');
+      if (body.classList.contains('dark')) {
+        btn.textContent = '☀️ Light Mode';
+      } else {
+        btn.textContent = '🌙 Dark Mode';
+      }
+    }
+  </script>
+</body>
+</html>
